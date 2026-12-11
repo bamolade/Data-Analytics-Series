@@ -1,2 +1,2 @@
 # Data-Analytics-Series
-A Portfolio of Data Analytics Projects Demonstrating Practical Applications of Data, Technology and Analytical Problem-Solving.
+A portfolio of Data Analytics projects, demonstrating practical applications of Data, Technology and Analytical problem-solving.
